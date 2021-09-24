@@ -7,3 +7,8 @@
 - Spent most of this week watching tutorials on typescript and react
 - Implemented basic form validation 
 - Completed UI for register page
+## 09.24.21 <br>
+- Added Firebase
+- Added OAuth for Google
+- Add logic so the user does not get logged out when refreshing page
+- Add forget password, and change password logic and ui

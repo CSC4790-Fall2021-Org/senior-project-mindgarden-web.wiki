@@ -11,4 +11,9 @@
 - Added Firebase
 - Added OAuth for Google
 - Add logic so the user does not get logged out when refreshing page
-- Add forget password, and change password logic and ui
+- Add forget password, and change password logic and UI
+## 10.01.21 <br>
+- Create new Profile Page
+- Fetch data from firestore and successfully display it 
+- Turn change password from page into component 
+- Research best file structure, and whether or not to use redux or useReducer. 

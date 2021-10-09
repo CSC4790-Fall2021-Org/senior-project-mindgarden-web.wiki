@@ -17,3 +17,7 @@
 - Fetch data from firestore and successfully display it 
 - Turn change password from page into component 
 - Research best file structure, and whether or not to use redux or useReducer. 
+## 10.08.21 <br>
+- Create Store Page UI
+- Create shareable modal
+- Add animations to modal and page. 

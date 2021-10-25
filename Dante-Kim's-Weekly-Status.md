@@ -21,3 +21,7 @@
 - Create Store Page UI
 - Create shareable modal
 - Add animations to modal and page. 
+## 10.22.21 <be>
+- Create responsive sidebar on homepage
+- Import plant images assets 
+- Fix a bunch of different small UI bugs

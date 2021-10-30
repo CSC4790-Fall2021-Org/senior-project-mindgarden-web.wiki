@@ -21,7 +21,11 @@
 - Create Store Page UI
 - Create shareable modal
 - Add animations to modal and page. 
-## 10.22.21 <be>
+## 10.22.21 <br>
 - Create responsive sidebar on homepage
 - Import plant images assets 
 - Fix a bunch of different small UI bugs
+## 10.29.21 <br>
+- Refactor out firebase logic
+- Create Firebase Context so data can be fetched anywhere
+- Create local storage to cache data

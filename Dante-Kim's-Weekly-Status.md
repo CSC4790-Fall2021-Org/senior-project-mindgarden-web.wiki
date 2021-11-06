@@ -29,3 +29,6 @@
 - Refactor out firebase logic
 - Create Firebase Context so data can be fetched anywhere
 - Create local storage to cache data
+## 11.05.21 <be>
+- Start UI for home page & featured meditation
+- Spent a couple of hours fixing the most obscure NPM errors, that I have yet to still fix, so I can't even get my development server up & running at this moment. 

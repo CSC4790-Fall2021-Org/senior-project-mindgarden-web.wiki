@@ -29,6 +29,9 @@
 - Refactor out firebase logic
 - Create Firebase Context so data can be fetched anywhere
 - Create local storage to cache data
-## 11.05.21 <be>
+## 11.05.21 <br>
 - Start UI for home page & featured meditation
 - Spent a couple of hours fixing the most obscure NPM errors, that I have yet to still fix, so I can't even get my development server up & running at this moment. 
+## 11.12.21 <br>
+- Finish most of the UI for the home page & categories tab. 
+- Finishing creating Firebase Context, so now I can write to the database and have it fetch all the data every time the home page loads. 

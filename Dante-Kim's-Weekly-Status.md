@@ -34,4 +34,9 @@
 - Spent a couple of hours fixing the most obscure NPM errors, that I have yet to still fix, so I can't even get my development server up & running at this moment. 
 ## 11.12.21 <br>
 - Finish most of the UI for the home page & categories tab. 
-- Finishing creating Firebase Context, so now I can write to the database and have it fetch all the data every time the home page loads. 
+- Finishing creating Firebase Context, so now I can write to the database and have it fetch all the data every time the home page loads.
+## 11.19.21 <br>
+- Complete 50% of play page ui
+- Finish ability to play audio from url
+- play, pause, and fast forward and rewind the audio
+- Add audio scrubber to fast forward and rewind. 

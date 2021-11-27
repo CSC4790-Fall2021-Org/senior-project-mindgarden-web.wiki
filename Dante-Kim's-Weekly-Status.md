@@ -39,4 +39,7 @@
 - Complete 50% of play page ui
 - Finish ability to play audio from url
 - play, pause, and fast forward and rewind the audio
-- Add audio scrubber to fast forward and rewind. 
+- Add audio scrubber to fast forward and rewind.
+## 11.26.21 <br>
+- Fix audio url state bug in-play page 
+- Redirect user to finished page when meditation is completed.  

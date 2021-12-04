@@ -43,3 +43,7 @@
 ## 11.26.21 <br>
 - Fix audio url state bug in-play page 
 - Redirect user to finished page when meditation is completed.  
+## 12.03.21 <br>
+(Inside home-page branch) 
+- Connect play page to firebase backend 
+- Add growing plant animation 
